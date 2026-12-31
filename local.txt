@@ -1,7 +1,3 @@
 VERCODE:2
-
-URL:https://wwasz.lanzoul.com/iysWJ4lbi8ng
-
-PWD:fhue
-
+URL:https://github.com/Wattamazing/AMAZINGJINGLOU/releases/download/JINGLOUTEST/_2.0Beta_v2.apk
 NOTE:testing
