@@ -1,2 +1,3 @@
 # AMAZINGJINGLOU
 THE SECRET OF JINGLOU APP
+#感谢张绰言为本软件做出的巨大贡献
