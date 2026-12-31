@@ -1,3 +1,4 @@
-VERCODE:2
-URL:https://github.com/Wattamazing/AMAZINGJINGLOU/releases/download/JINGLOUTEST/_2.0Beta_v2.apk
-NOTE:testing
+VERCODE:260201
+URL:https://github.com/Wattamazing/AMAZINGJINGLOU/releases/download/260201/caodanhutong_260201.apk
+NOTE:260201
+
